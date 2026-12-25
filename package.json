@@ -46,5 +46,13 @@
   },
   "bugs": {
     "url": "https://github.com/AI-GrandFather/dockerfile-xray/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ]
 }
