@@ -11,6 +11,16 @@ Built on Node.js 20+ standard libraries only (`"dependencies": {}`). Offline, de
 
 ---
 
+![Terminal demo of dockerfile-xray](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/dockerfile-xray scan Dockerfile.vulnerable
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Why `dockerfile-xray`?
 
 Most container linters either require a heavy Go/Haskell binary, skip `docker-compose.yml`, ignore BuildKit heredocs, or tell you what is wrong without showing how much image bloat you save or generating a hardened diff.

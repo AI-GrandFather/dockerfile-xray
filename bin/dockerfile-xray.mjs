@@ -12,7 +12,7 @@ import { hardenDockerfile } from "../src/fixer.mjs";
 import { formatTerminal, formatJson, formatSarif } from "../src/reporters.mjs";
 import { formatHtmlReport } from "../src/report-html.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 const HELP = `dockerfile-xray v${VERSION} — Zero-dependency Dockerfile & Compose security/layer auditor
 

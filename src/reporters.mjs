@@ -125,7 +125,7 @@ export function formatSarif(result) {
         tool: {
           driver: {
             name: "dockerfile-xray",
-            version: "1.0.0",
+            version: "1.1.0",
             informationUri: "https://atharbuilds.com",
             rules: allRules.map((r) => ({
               id: r.id,
