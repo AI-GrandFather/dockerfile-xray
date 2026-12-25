@@ -1,0 +1,43 @@
+{
+  "name": "dockerfile-xray",
+  "version": "1.0.0",
+  "description": "Zero-dependency Dockerfile & docker-compose security auditor, layer bloat estimator, cache-bust detector, SARIF reporter, and auto-hardener.",
+  "type": "module",
+  "main": "./src/scanner.mjs",
+  "exports": {
+    ".": "./src/scanner.mjs",
+    "./parser": "./src/parser.mjs",
+    "./compose": "./src/compose.mjs",
+    "./rules": "./src/rules.mjs",
+    "./layers": "./src/layers.mjs",
+    "./fixer": "./src/fixer.mjs",
+    "./reporters": "./src/reporters.mjs",
+    "./report-html": "./src/report-html.mjs"
+  },
+  "bin": {
+    "dockerfile-xray": "./bin/dockerfile-xray.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "demo": "node bin/dockerfile-xray.mjs scan examples/"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "docker",
+    "dockerfile",
+    "docker-compose",
+    "container-security",
+    "devsecops",
+    "cis-benchmark",
+    "static-analysis",
+    "sarif",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "Mian Muhammad Athar",
+  "homepage": "https://atharbuilds.com",
+  "license": "MIT",
+  "dependencies": {}
+}

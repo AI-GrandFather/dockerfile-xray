@@ -1,0 +1,26 @@
+services:
+  api:
+    image: myorg/api:latest
+    privileged: true
+    network_mode: host
+    pid: host
+    cap_add:
+      - SYS_ADMIN
+    environment:
+      NODE_ENV: production
+      DB_PASSWORD: superSecretProdPassword99
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - "0.0.0.0:5432:5432"
+
+  worker:
+    image: node:20.18-alpine@sha256:9c2b8f6a1a4e0c8e7f1d2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d
+    read_only: true
+    environment:
+      - QUEUE_URL=${QUEUE_URL}
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 256M

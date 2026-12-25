@@ -1,0 +1,19 @@
+FROM node:20
+
+WORKDIR app
+
+ENV NODE_ENV=production
+ENV STRIPE_API_KEY=sk_test_00000000000000000000
+
+RUN apt-get update
+RUN apt-get install -y curl git gcc make openssh-server
+RUN curl -fsSL https://example.com/install.sh | bash
+
+COPY . .
+RUN npm install
+
+ADD config.json /app/config.json
+RUN chmod 777 /app/config.json
+
+EXPOSE 22 80
+CMD node server.js
