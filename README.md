@@ -3,6 +3,7 @@
 [![CI](https://github.com/AI-GrandFather/dockerfile-xray/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/dockerfile-xray/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![npm](https://img.shields.io/npm/v/dockerfile-xray)](https://www.npmjs.com/package/dockerfile-xray)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
 
 Zero-dependency **Dockerfile & `docker-compose.yml` security auditor**, **layer bloat estimator**, **cache-bust detector**, **SARIF 2.1.0 reporter**, and **auto-hardener**.
@@ -16,7 +17,7 @@ Built on Node.js 20+ standard libraries only (`"dependencies": {}`). Offline, de
 Run it without cloning or installing (Node.js 20 or newer):
 
 ```bash
-npx github:AI-GrandFather/dockerfile-xray scan Dockerfile.vulnerable
+npx dockerfile-xray scan Dockerfile.vulnerable
 ```
 
 [What changed in the latest version](CHANGELOG.md)
